@@ -7,6 +7,10 @@ repositories {
     mavenCentral()
 }
 
+dependencies {
+    implementation("io.micronaut.serde:micronaut-serde-api")
+}
+
 micronaut {
     version("4.10.8")
     openapi {
