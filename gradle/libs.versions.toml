@@ -1,0 +1,6 @@
+[versions]
+micronaut-gradle = "4.6.1"
+
+[plugins]
+micronaut-library = { id = "io.micronaut.library", version.ref = "micronaut-gradle" }
+micronaut-openapi = { id = "io.micronaut.openapi", version.ref = "micronaut-gradle" }
